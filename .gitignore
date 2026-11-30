@@ -1,5 +1,6 @@
 # Virtual environment
 .venv/
+venv/
 
 # Python cache
 __pycache__/
@@ -11,10 +12,15 @@ __pycache__/
 # Dataset files
 data/raw/
 data/processed/
+data/kaggle_dogs_vs_cats/
+data/kaggle_dogs_vs_cats_small/
 
 # Saved models
 *.keras
 *.h5
+
+# Compressed dataset files
+*.zip
 
 # Environment variables
 .env
